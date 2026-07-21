@@ -70,11 +70,12 @@ pipeline {
                 sshagent(credentials: ['aly-aws']) {
 
                     sh '''
-                    scp -o StrictHostKeyChecking=no *.html ubuntu@10.0.142.29:/var/www/html/
+                    scp -o StrictHostKeyChecking=no index.html ubuntu@10.0.142.29:/tmp/
 
-                    scp -o StrictHostKeyChecking=no *.html ubuntu@10.0.151.178:/var/www/html/
+                    scp -o StrictHostKeyChecking=no index.html ubuntu@10.0.151.178:/tmp/
                     '''
                 }
+
             }
         }
     }
