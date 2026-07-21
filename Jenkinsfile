@@ -30,7 +30,6 @@ pipeline {
                       --destination "$AZ_SHARE" \
                       --source . \
                       --pattern "*.html" \
-                      --overwrite \
                       --no-progress
                     '''
                 }
